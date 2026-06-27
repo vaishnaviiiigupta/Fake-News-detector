@@ -1,0 +1,1 @@
+{"name":"server","dependencies":{"cors":"^2.8.6","express":"^4.22.2","natural":"^8.1.1","rss-parser":"^3.13.0"},"scripts":{"start":"node server.js"}}
